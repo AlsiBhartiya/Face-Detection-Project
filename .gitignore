@@ -1,0 +1,38 @@
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+venv.bak/
+ENV.bak/
+
+# Conda specific (Usually envs are outside project folder)
+# If your 'face_detection' env IS inside the project folder, add its name here:
+# face_detection/
+
+# Jupyter Notebook specific
+.ipynb_checkpoints/
+
+# --- Ignore All Data ---
+data/
+faces.csv
+
+# Ultralytics specific - Ignore runs and downloaded models
+runs/
+*.pt
+
+# --- IMPORTANT: Keep ONLY your BEST trained model ---
+# Make sure this path is correct for your best 50-epoch YOLOv8 run
+!runs/detect/train_50_epochs8/weights/best.pt
+
+# VS Code specific
+.vscode/
+*.code-workspace
+
+# OS specific
+.DS_Store
+Thumbs.db
